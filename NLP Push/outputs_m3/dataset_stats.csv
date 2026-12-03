@@ -1,0 +1,10 @@
+language,source,Against,Favour,None,All
+Bengali,semeval16,12,207,160,379
+Bengali,synthetic_codemixed,26,11,20,57
+Bengali,synthetic_native,46,56,279,381
+Bengali,youtube_pseudo,0,0,30,30
+Hindi,semeval16,12,203,156,371
+Hindi,synthetic_codemixed,22,13,60,95
+Hindi,synthetic_native,131,176,278,585
+Hindi,youtube_pseudo,0,70,70,140
+All,,249,736,1053,2038

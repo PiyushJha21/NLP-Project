@@ -1,0 +1,10 @@
+torch>=2.2
+transformers>=4.44,<5
+peft>=0.12
+accelerate
+sentencepiece
+numpy
+pandas
+scikit-learn
+gradio>=4.0
+bitsandbytes   # only needed for --load_4bit
