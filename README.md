@@ -81,3 +81,24 @@ This repository contains an NLP pipeline for stance detection on climate change 
 - Running Qwen2.5-7B LoRA requires substantial GPU memory. On lower-tier GPUs (e.g. T4 with 16GB VRAM), adjust `bs` (batch size) or toggle `on=False` for `'qwen7b_lora'` under `MODELS` config for a faster, lower-memory run.
 - Scraping without a YouTube API key is subject to rate limiting and IP blocking by YouTube.
 
+
+---
+
+## Model Weights
+
+The pretrained model weights are hosted on Google Drive because of their large file size (approximately 5.1 GB).
+
+**Download:** [models.tar.gz](https://drive.google.com/file/d/1LKiz0Ghd9MzaboXpMdLKI7h7TrU8DvJ-/view?usp=sharing)
+
+### Setup
+
+1. Download `models.tar.gz` from Google Drive.
+2. Extract the archive.
+3. Place the extracted model files in the directory expected by the inference script or notebook.
+4. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+**Note:** The model archive is hosted externally and is not included in this GitHub repository.
