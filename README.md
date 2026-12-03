@@ -102,3 +102,11 @@ pip install -r requirements.txt
 ```
 
 **Note:** The model archive is hosted externally and is not included in this GitHub repository.
+
+---
+
+## Project Setup and Execution Guide
+
+For complete installation instructions, model extraction, GPU configuration, inference, and demo execution, see:
+
+**[PROJECT HANDOFF GUIDE](PROJECT_HANDOFF_GUIDE.md)**
